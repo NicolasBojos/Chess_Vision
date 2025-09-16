@@ -1,0 +1,12 @@
+opencv-python
+numpy
+matplotlib
+ultralytics
+torch
+scipy
+python-chess
+pandas
+ipython
+streamlit
+scikit_learn
+pillow

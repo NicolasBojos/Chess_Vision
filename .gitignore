@@ -1,0 +1,7 @@
+datasets/
+*zone.identifier
+/datasets/
+*.zone.identifier
+datasets/
+*.Zone.Identifier
+ChessVisEnv/
